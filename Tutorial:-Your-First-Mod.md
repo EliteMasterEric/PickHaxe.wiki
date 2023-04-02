@@ -42,4 +42,20 @@ haxelib run pickhaxe setup
 
 Note that this process will need to be rerun each time you update PickHaxe, and additionally this does not work on the Nightly branch.
 
-#
+# Step 3. Initialize a New Project
+
+Once you are ready to start, create an empty folder for your project and run:
+
+```
+haxelib run pickhaxe init
+```
+
+The setup should walk you through choosing a mod ID, and other steps to initialize your basic project.
+
+The project files will generate in your current folder once you are done, it will look like this:
+
+```
+|- src/
+|- resources/
+|- project.xml
+```
