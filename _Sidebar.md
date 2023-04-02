@@ -2,8 +2,8 @@
 
 ## Tutorials
 
-- [Your First Mod](./tutorial-first-mod/)
-- [Target-Specific Code](./tutorial-target-specific-code/)
+- [Your First Mod](./Tutorial:-Your-First-Mod/)
+- [Target-Specific Code](./Tutorial:-Target-Specific-Code/)
 - [Using Auto-Generated Externs](./tutorial-auto-generated-externs/)
 
 ## Documentation
