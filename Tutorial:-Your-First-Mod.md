@@ -56,6 +56,65 @@ The project files will generate in your current folder once you are done, it wil
 
 ```
 |- src/
+  |- <mod-path>
+    |- ModIdMod.hx
 |- resources/
+  |- assets/
+    |- <mod-id>
+  |- data/
+    |- <mod-id>
 |- project.xml
 ```
+
+# Step 4. Develop
+
+Add code to your source path.
+
+Via Haxe's automatic extern generation, you can directly access any classes which are available in your target version of Minecraft (use the official Mojang mappings or Parchment mappings when looking up documentation). You can also access classes for your target loader.
+
+```
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.monster.Creeper;
+
+var creeper:Creeper = new Creeper(EntityType.CREEPER, level);
+creeper.setPosition(player.getPos());
+world.spawnEntity(creeper);
+```
+
+Certain classes also have their own set of externs provided by PickHaxe. These attempt to match the classnames and methods of the latest release version of Minecraft, while also providing backwards and forwards compatibility where applicable.
+
+If you want to distinguish between mod loaders in your own code, use the provided compile defines:
+
+```
+#if fabric
+LOGGER.info('Hello Fabric World! Welcome to Minecraft ${Environment.MINECRAFT_VERSION}!');
+#end
+
+#if forge
+LOGGER.info('Hello Forge World! Welcome to Minecraft ${Environment.MINECRAFT_VERSION}!');
+#end
+```
+
+If you want to distinguish between Minecraft versions, use the provided compile defines:
+
+```
+#if minecraft_gteq_1_19_3
+LOGGER.info('Hello, Minecraft 1.19.3 or newer!');
+#end
+
+#if minecraft_lt_1_19_3
+LOGGER.info('Hello, Minecraft before 1.19.3!');
+#end
+```
+
+# Step 5. Build and Make
+
+Building the project is simple. First run the following command:
+
+```
+haxelib run pickhaxe build fabric 1.19.3
+```
+
+The `build` command takes two arguments; the mod loader to target, and the Minecraft version to target.
+
+The `build` command generates
