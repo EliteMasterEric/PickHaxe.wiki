@@ -117,4 +117,12 @@ haxelib run pickhaxe build fabric 1.19.3
 
 The `build` command takes two arguments; the mod loader to target, and the Minecraft version to target.
 
-The `build` command generates
+The `build` command generates a Java project in your `./generated/` folder; you may inspect this if you need to, or simply run the following command to generate your JAR:
+
+```
+haxelib run pickhaxe make fabric 1.19.3
+```
+
+Make sure to run both commands in sequence, or you will potentially produce an invalid JAR.
+
+The resulting JAR will be placed in your project folder, in the `build` directory.
