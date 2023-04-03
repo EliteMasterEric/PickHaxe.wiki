@@ -22,8 +22,9 @@ Until this issue is resolved, the `jvm` target cannot be used by PickHaxe for ve
 
 This leaves the alternative. Haxe's `java` target produces Java source code from Haxe source code, rather than bytecode. PickHaxe can then pass this source code to Fabric Loom or ForgeGradle as though they were typical Minecraft modding projects, producing valid mod JARs automatically. All PickHaxe has to do is ensure that it can produce valid Java source code from the user's Haxe source code.
 
-However, this process has been problematic. `java` is a [Tier 3 target](https://haxe.org/documentation/introduction/compiler-targets.html), with little active development or maintenance focus from the Haxe Foundation. The result is a laundry list of issues:
+However, this process has been problematic. `java` is a [Tier 3 target](https://haxe.org/documentation/introduction/compiler-targets.html), with little active development or maintenance focus from the Haxe Foundation. [With the Haxe 4.3.0 release, it has also been marked as "regression fixes only"](https://github.com/HaxeFoundation/haxe/wiki/Target-Support-Level#java-and-c-since-430). The result is a laundry list of issues:
 
 * [Incompatibility between java.lang.Enum and Haxe Enums](https://github.com/HaxeFoundation/haxe/issues/11080)
 * [Typedefs between adjacent modules overlap](https://github.com/HaxeFoundation/haxe/issues/11079)
 * [Functional interfaces not working](https://github.com/HaxeFoundation/haxe/issues/11054)
+* [Type constraints don't carry over](https://github.com/HaxeFoundation/haxe/issues/10331) (issue is closed but the bug is not resolved)
