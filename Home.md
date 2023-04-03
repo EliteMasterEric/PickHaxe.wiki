@@ -4,11 +4,9 @@ This is the central hub for documentation and tutorials on usage and implementat
 
 ## Tutorials
 
-- [Your First Mod](./tutorial-first-mod/)
-- [Target-Specific Code](./tutorial-target-specific-code/)
-- [Using Auto-Generated Externs](./tutorial-auto-generated-externs/)
+- [Your First Mod](./Tutorial:-Your-First-Mod/)
 
 ## Documentation
 
-- [Haxe and the Java Target](./documentation-haxe-java/)
-- [Plugins](./documentation-plugins/)
+- [Java and JVM Target Issues](./Java-and-JVM-Target-Issues/)
+- [Plugins](./Plugins/)
