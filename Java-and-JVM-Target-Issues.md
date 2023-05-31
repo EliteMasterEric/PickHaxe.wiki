@@ -27,4 +27,5 @@ However, this process has been problematic. `java` is a [Tier 3 target](https://
 * [Incompatibility between java.lang.Enum and Haxe Enums](https://github.com/HaxeFoundation/haxe/issues/11080)
 * [Typedefs between adjacent modules overlap](https://github.com/HaxeFoundation/haxe/issues/11079)
 * [Functional interfaces being applied to functions](https://github.com/HaxeFoundation/haxe/issues/11054)
-* [Type constraints don't carry over](https://github.com/HaxeFoundation/haxe/issues/10331) (issue is closed but the bug is not resolved)
+* [Type constraints don't carry over](https://github.com/HaxeFoundation/haxe/issues/10331) ([Link #2](https://github.com/HaxeFoundation/haxe/issues/9536))
+  * (issue is closed but the bug is not resolved)
