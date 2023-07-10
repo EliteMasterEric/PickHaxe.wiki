@@ -18,6 +18,10 @@ Haxe's `jvm` target always produces Java classes for class version `52 (0x0034)`
 
 Until this issue is resolved, the `jvm` target cannot be used by PickHaxe for versions later than Minecraft 1.16.
 
+Additional known issues with the JVM target:
+
+* [Resources are placed in the wrong path (META-INF becomes META-x45INF)](https://github.com/HaxeFoundation/haxe/issues/11275)
+
 # Java
 
 This leaves the alternative. Haxe's `java` target produces Java source code from Haxe source code, rather than bytecode. PickHaxe can then pass this source code to Fabric Loom or ForgeGradle as though they were typical Minecraft modding projects, producing valid mod JARs automatically. All PickHaxe has to do is ensure that it can produce valid Java source code from the user's Haxe source code.
