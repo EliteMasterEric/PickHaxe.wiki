@@ -4,8 +4,9 @@ You will first need to download the following programs:
 
 - [Haxe 4.3.0]() or greater
   - If Haxe 4.3.0 has not been publicly released yet, download a release candidate build from here (scroll to the bottom and download the appropriate artifact): https://github.com/HaxeFoundation/haxe/actions/runs/4584811876
-- [Java Development Kit](https://www.oracle.com/java/technologies/downloads/) 17 (or greater)
+- [Java Development Kit](https://www.oracle.com/java/technologies/downloads/) 17
   - JDK 8 will not work if you are making Minecraft mods for 1.17+.
+  - JDK 18+ will not work either
   - You shouldn't need to download your JDK later to build for older Minecraft versions.
 
 # Step 2. Setup PickHaxe
