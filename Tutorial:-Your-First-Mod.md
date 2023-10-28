@@ -82,7 +82,12 @@ creeper.setPosition(player.getPos());
 world.spawnEntity(creeper);
 ```
 
-Certain classes also have their own set of externs provided by PickHaxe. These attempt to match the classnames and methods of the latest release version of Minecraft, while also providing backwards and forwards compatibility where applicable.
+Note that PickHaxe provides a body of compatibility shims for many common use cases. These are available in the `net.pickhaxe.compat` package, and 
+more are being added all the time. They strive to provide the full functionality of the parent classes, in a manner which matches the latest release version of Minecraft, while standardizing functionality across versions of Minecraft and across mod loaders.
+
+If a compatibility shim class does not exist for a given class, or lacks functionality you need, this does not mean PickHaxe does not support those features, but rather, that it is on the developer using PickHaxe to make their mod to either develop for a single Minecraft version and mod loader, or to utilize compile defines to include or exclude code for specific builds.
+
+If you are targeting a single Minecraft version and mod loader this way, the `net.pickhaxe.compat` package can be completely ignored, and you may simply access Minecraft's APIs and your loader's APIs directly; with this workflow, the mod's source becomes extremely similar to a standard Java project, except the resulting source code can make use of Haxe's syntax and language features.
 
 If you want to distinguish between mod loaders in your own code, use the provided compile defines:
 
