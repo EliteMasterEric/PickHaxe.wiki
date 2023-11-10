@@ -6,5 +6,6 @@
 
 ## Documentation
 
-- [Java and JVM Target Issues](./Java-and-JVM-Target-Issues/)
+- [Conditional Compilation](./Conditional-Compilation/)
+- [PickHaxe Command](./PickHaxe-Command)
 - [Plugins](./Plugins/)
