@@ -5,9 +5,10 @@ This is the central hub for documentation and tutorials on usage and implementat
 ## Tutorials
 
 - [Your First Mod](./Tutorial:-Your-First-Mod/)
+- [Conditional Compilation](./Conditional-Compilation/)
+- [Mixins](./Mixins/)
 
 ## Documentation
 
-- [Conditional Compilation](./Conditional-Compilation/)
 - [PickHaxe Command](./PickHaxe-Command)
 - [Plugins](./Plugins/)
