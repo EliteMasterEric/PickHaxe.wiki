@@ -59,7 +59,7 @@ import net.pickhaxe.core.Mixin;
 abstract class PlayerRendererMixin implements Mixin extends net.minecraft.client.renderer.entity.LivingEntityRenderer<net.minecraft.client.player.AbstractClientPlayer, net.minecraft.client.model.PlayerModel<net.minecraft.client.player.AbstractClientPlayer>> {}
 ```
 
-The next step would be to call the superconstructor, but PickHaxe has you covered there too.
+The next step would be to determine the superconstructor to call, but PickHaxe has you covered there too. PickHaxe will inject the generated constructor into the mixin class automatically; tyou can turn this off by providing a constructor yourself or adding the parameter `autoConstructor: false` to the mixin metadata.
 
 ```
 ./src/com/example/mymodid/mixin/PlayerRendererMixin.hx:14: character 1 : Mixin PlayerRendererMixin should have a constructor, automatically adding one...
