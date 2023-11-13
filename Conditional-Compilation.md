@@ -1,6 +1,6 @@
 Haxe's [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) feature utilizes compiler flags (or "defines") to allow for chunks of code (from entire files to individual expressions) to be included or excluded depending on the circumstances. This is an incredibly core part of what makes PickHaxe functional, and powerful.
 
-PickHaxe provides a wide variety of defines, which allow you to create large mods with support across multiple versions, in a manner which would be impossible with Java.
+PickHaxe provides a wide variety of defines, which allow you to create large mods with support across multiple versions, in a manner which would be impossible with Java. You can look these up at any time with the command `haxe -lib pickhaxe --help-user-defines`.
 
 ## Minecraft Version
 
