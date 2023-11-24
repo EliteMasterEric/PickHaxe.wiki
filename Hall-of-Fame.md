@@ -11,9 +11,10 @@ Haxe compiler issues reported and resolved through development of PickHaxe.
 1. [Overload functions fail to resolve enum identifiers](https://github.com/HaxeFoundation/haxe/issues/11372)
 
 # Fixed but Untested
+1. [Field annotations not properly exported at runtime](https://github.com/HaxeFoundation/haxe/issues/11370)
 
 # Unresolved
 1. [Similarly named typedefs in adjacent modules cause overlap](https://github.com/HaxeFoundation/haxe/issues/11079)
 1. [Compiler failure attempting to relocate haxe root package](https://github.com/HaxeFoundation/haxe/issues/11361)
-1. [Field annotations not properly exported at runtime](https://github.com/HaxeFoundation/haxe/issues/11370)
+1. [@:strict doesn't support using annotations as arguments](https://github.com/HaxeFoundation/haxe/issues/10516)
 1. [Generated functions not extending proper FunctionalInterface with overloads](https://github.com/HaxeFoundation/haxe/issues/11390)
