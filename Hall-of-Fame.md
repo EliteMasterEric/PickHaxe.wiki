@@ -24,4 +24,5 @@ Haxe compiler issues reported and resolved through development of PickHaxe.
 
 
 # Unreported
-Unix.Unix_error(Unix.EBADF, "recv", "")
+Linux: Unix.Unix_error(Unix.EBADF, "recv", "")
+Windows: Unix.Unix_error(40, "recv", "")
